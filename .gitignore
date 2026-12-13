@@ -1,0 +1,9 @@
+.env
+log.txt
+agent-trace*
+*.zip
+__pycache__/
+.venv/
+*.pyc
+*.db
+*.sqlite
